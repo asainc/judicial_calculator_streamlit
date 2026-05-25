@@ -1,0 +1,5 @@
+timestamp,user,event_type,processo_id,details
+2026-05-25T01:15:02,desenvolvimento_local,acesso_aplicacao,,{}
+2026-05-25T01:15:25,desenvolvimento_local,calculo_concluido,123,{}
+2026-05-25T01:15:50,desenvolvimento_local,revisao_humana,123,"{""origem"": ""edicao_parametros_interface""}"
+2026-05-25T01:16:11,desenvolvimento_local,calculo_concluido,123,{}

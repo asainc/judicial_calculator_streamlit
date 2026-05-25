@@ -1,0 +1,90 @@
+{
+  "processo_id": "456",
+  "parcelas": [
+    {
+      "item": 1,
+      "descricao": "Condenação principal reconhecida em sentença",
+      "data": "2019-03-15",
+      "valor_singelo": "1250.00",
+      "source_file": "456_02_sentenca_mockada.pdf",
+      "source_page": 1,
+      "confidence": 0.91
+    }
+  ],
+  "params": {
+    "mes_atualizacao": "Agosto",
+    "ano_atualizacao": 2024,
+    "indice": "tjsp_inpc_ipca15_lei_14905",
+    "juros_compensatorios_taxa": "0",
+    "juros_compensatorios_periodicidade": "mensal",
+    "juros_compensatorios_pro_rata": false,
+    "juros_compensatorios_tipo": "capitalizacao_simples",
+    "juros_compensatorios_data_inicio": null,
+    "juros_moratorios_taxa": "0",
+    "juros_moratorios_periodicidade": "diaria",
+    "juros_moratorios_pro_rata": true,
+    "juros_moratorios_tipo": "taxa_legal_12_aa_6_aa",
+    "juros_moratorios_data_inicio": "2019-03-15",
+    "juros_moratorios_sobre_compensatorios": false,
+    "incidir_multa_sobre_juros_compensatorios": false,
+    "incidir_multa_sobre_juros_moratorios": false,
+    "incidir_multa_sobre_parcelas_a_vencer": false,
+    "incidir_honorarios_sobre_multa": false,
+    "multa_percentual": "0",
+    "honorarios": "10",
+    "honorarios_tipo": "percentual",
+    "art_523": "nao_aplicar"
+  },
+  "document_roles": [
+    {
+      "filename": "456_01_peticao_inicial_mockada.pdf",
+      "document_type": "peticao_inicial",
+      "summary": "Contexto do pedido e valor alegado.",
+      "confidence": 0.95
+    },
+    {
+      "filename": "456_02_sentenca_mockada.pdf",
+      "document_type": "sentenca",
+      "summary": "Fonte do valor principal, vencimento e honorários.",
+      "confidence": 0.94
+    },
+    {
+      "filename": "456_03_acordao_mockado.pdf",
+      "document_type": "acordao",
+      "summary": "Fonte final dos juros moratórios pela Taxa Legal/art. 406 CC.",
+      "confidence": 0.96
+    }
+  ],
+  "extraction_audit": [
+    {
+      "processo_id": "456",
+      "field_path": "parcelas[0].valor_singelo",
+      "extracted_value": "1250.00",
+      "source_file": "456_02_sentenca_mockada.pdf",
+      "source_page": 1,
+      "confidence": 0.91,
+      "evidence": "Sentença reconhece condenação principal de R$ 1.250,00.",
+      "status": "extraido"
+    },
+    {
+      "processo_id": "456",
+      "field_path": "params.honorarios",
+      "extracted_value": "10",
+      "source_file": "456_02_sentenca_mockada.pdf",
+      "source_page": 1,
+      "confidence": 0.9,
+      "evidence": "Sentença fixa honorários em 10%.",
+      "status": "extraido"
+    },
+    {
+      "processo_id": "456",
+      "field_path": "params.juros_moratorios_tipo",
+      "extracted_value": "taxa_legal_12_aa_6_aa",
+      "source_file": "456_03_acordao_mockado.pdf",
+      "source_page": 1,
+      "confidence": 0.96,
+      "evidence": "Acórdão determina Taxa Legal/art.406 CC a partir de 30/08/2024.",
+      "status": "extraido"
+    }
+  ]
+}

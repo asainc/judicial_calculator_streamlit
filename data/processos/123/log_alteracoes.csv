@@ -1,0 +1,2 @@
+processo_id,timestamp,origem,campo,valor_anterior,valor_novo
+123,2026-05-25T01:15:50,edicao_parametros_interface,params.mes_atualizacao,Agosto,Junho

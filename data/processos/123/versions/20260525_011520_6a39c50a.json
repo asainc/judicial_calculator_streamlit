@@ -1,0 +1,116 @@
+{
+  "version_id": "20260525_011520_6a39c50a",
+  "created_at": "2026-05-25T01:15:20",
+  "processo_id": "123",
+  "event_type": "validacao_humana_confirmada",
+  "user": "desenvolvimento_local",
+  "reason": "Usuário confirmou a validação humana dos campos antes do cálculo.",
+  "diff": [],
+  "payload": {
+    "processo_id": "123",
+    "parcelas": [
+      {
+        "item": 1,
+        "descricao": "Parcela contratual vencida em janeiro de 2011",
+        "data": "2011-01-01",
+        "valor_singelo": "740.00",
+        "source_file": "123_02_extratos_pagamento_mockado.pdf",
+        "source_page": 1,
+        "confidence": 0.98
+      },
+      {
+        "item": 2,
+        "descricao": "Parcela contratual vencida em fevereiro de 2011",
+        "data": "2011-02-01",
+        "valor_singelo": "740.00",
+        "source_file": "123_02_extratos_pagamento_mockado.pdf",
+        "source_page": 1,
+        "confidence": 0.98
+      }
+    ],
+    "params": {
+      "mes_atualizacao": "Agosto",
+      "ano_atualizacao": 2024,
+      "indice": "tjsp_inpc_ipca15_lei_14905",
+      "juros_compensatorios_taxa": "0",
+      "juros_compensatorios_periodicidade": "mensal",
+      "juros_compensatorios_pro_rata": false,
+      "juros_compensatorios_tipo": "capitalizacao_simples",
+      "juros_compensatorios_data_inicio": null,
+      "juros_moratorios_taxa": "1",
+      "juros_moratorios_periodicidade": "mensal",
+      "juros_moratorios_pro_rata": false,
+      "juros_moratorios_tipo": "capitalizacao_simples",
+      "juros_moratorios_data_inicio": null,
+      "juros_moratorios_sobre_compensatorios": false,
+      "multa_percentual": "0",
+      "incidir_multa_sobre_juros_compensatorios": false,
+      "incidir_multa_sobre_juros_moratorios": false,
+      "incidir_multa_sobre_parcelas_a_vencer": false,
+      "honorarios": "0",
+      "honorarios_tipo": "percentual",
+      "incidir_honorarios_sobre_multa": false,
+      "art_523": "nao_aplicar"
+    },
+    "document_roles": [
+      {
+        "filename": "123_01_peticao_inicial_mockada.pdf",
+        "document_type": "peticao_inicial",
+        "summary": "Contexto e pedido inicial.",
+        "confidence": 0.98
+      },
+      {
+        "filename": "123_02_extratos_pagamento_mockado.pdf",
+        "document_type": "extratos_pagamento",
+        "summary": "Fonte das parcelas, datas e valores.",
+        "confidence": 0.99
+      },
+      {
+        "filename": "123_03_sentenca_mockada.pdf",
+        "document_type": "sentenca",
+        "summary": "Critérios de correção, juros e art. 523.",
+        "confidence": 0.96
+      }
+    ],
+    "extraction_audit": [
+      {
+        "processo_id": "123",
+        "field_path": "parcelas",
+        "extracted_value": "2 parcelas de R$ 740,00",
+        "source_file": "123_02_extratos_pagamento_mockado.pdf",
+        "source_page": 1,
+        "confidence": 0.98,
+        "evidence": "Tabela de extratos com vencimentos e valores.",
+        "status": "extraido"
+      },
+      {
+        "processo_id": "123",
+        "field_path": "params.indice",
+        "extracted_value": "tjsp_inpc_ipca15_lei_14905",
+        "source_file": "123_03_sentenca_mockada.pdf",
+        "source_page": 1,
+        "confidence": 0.95,
+        "evidence": "Sentença define o índice de correção.",
+        "status": "extraido"
+      },
+      {
+        "processo_id": "123",
+        "field_path": "params.juros_moratorios_taxa",
+        "extracted_value": "1",
+        "source_file": "123_03_sentenca_mockada.pdf",
+        "source_page": 1,
+        "confidence": 0.92,
+        "evidence": "Sentença fixa juros simples de 1% ao mês.",
+        "status": "extraido"
+      }
+    ],
+    "document_conflicts": [],
+    "workflow_status": "revisado",
+    "workflow_status_reason": "Usuário confirmou a validação humana dos campos antes do cálculo.",
+    "human_validation_confirmed": true,
+    "human_validation_hash": "b3159bbcbb196d2515050b434958109cca3d608f940858156705c8c14e97ed24",
+    "human_validation_at": "2026-05-25T01:15:20",
+    "human_validation_user": "desenvolvimento_local"
+  },
+  "result_summary": []
+}

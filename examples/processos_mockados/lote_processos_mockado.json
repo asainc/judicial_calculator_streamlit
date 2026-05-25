@@ -1,0 +1,87 @@
+[
+  {
+    "processo_id": "123",
+    "parcelas": [
+      {
+        "item": 1,
+        "descricao": "Parcela contratual vencida em janeiro de 2011",
+        "data": "2011-01-01",
+        "valor_singelo": "740.00",
+        "source_file": "123_02_extratos_pagamento_mockado.pdf",
+        "source_page": 1,
+        "confidence": 0.98
+      },
+      {
+        "item": 2,
+        "descricao": "Parcela contratual vencida em fevereiro de 2011",
+        "data": "2011-02-01",
+        "valor_singelo": "740.00",
+        "source_file": "123_02_extratos_pagamento_mockado.pdf",
+        "source_page": 1,
+        "confidence": 0.98
+      }
+    ],
+    "params": {
+      "mes_atualizacao": "Agosto",
+      "ano_atualizacao": 2024,
+      "indice": "tjsp_inpc_ipca15_lei_14905",
+      "juros_compensatorios_taxa": "0",
+      "juros_compensatorios_periodicidade": "mensal",
+      "juros_compensatorios_pro_rata": false,
+      "juros_compensatorios_tipo": "capitalizacao_simples",
+      "juros_compensatorios_data_inicio": null,
+      "juros_moratorios_taxa": "1",
+      "juros_moratorios_periodicidade": "mensal",
+      "juros_moratorios_pro_rata": false,
+      "juros_moratorios_tipo": "capitalizacao_simples",
+      "juros_moratorios_data_inicio": null,
+      "juros_moratorios_sobre_compensatorios": false,
+      "incidir_multa_sobre_juros_compensatorios": false,
+      "incidir_multa_sobre_juros_moratorios": false,
+      "incidir_multa_sobre_parcelas_a_vencer": false,
+      "incidir_honorarios_sobre_multa": false,
+      "multa_percentual": "0",
+      "honorarios": "0",
+      "honorarios_tipo": "percentual",
+      "art_523": "nao_aplicar"
+    }
+  },
+  {
+    "processo_id": "456",
+    "parcelas": [
+      {
+        "item": 1,
+        "descricao": "Condenação principal reconhecida em sentença",
+        "data": "2019-03-15",
+        "valor_singelo": "1250.00",
+        "source_file": "456_02_sentenca_mockada.pdf",
+        "source_page": 1,
+        "confidence": 0.91
+      }
+    ],
+    "params": {
+      "mes_atualizacao": "Agosto",
+      "ano_atualizacao": 2024,
+      "indice": "tjsp_inpc_ipca15_lei_14905",
+      "juros_compensatorios_taxa": "0",
+      "juros_compensatorios_periodicidade": "mensal",
+      "juros_compensatorios_pro_rata": false,
+      "juros_compensatorios_tipo": "capitalizacao_simples",
+      "juros_compensatorios_data_inicio": null,
+      "juros_moratorios_taxa": "0",
+      "juros_moratorios_periodicidade": "diaria",
+      "juros_moratorios_pro_rata": true,
+      "juros_moratorios_tipo": "taxa_legal_12_aa_6_aa",
+      "juros_moratorios_data_inicio": "2019-03-15",
+      "juros_moratorios_sobre_compensatorios": false,
+      "incidir_multa_sobre_juros_compensatorios": false,
+      "incidir_multa_sobre_juros_moratorios": false,
+      "incidir_multa_sobre_parcelas_a_vencer": false,
+      "incidir_honorarios_sobre_multa": false,
+      "multa_percentual": "0",
+      "honorarios": "10",
+      "honorarios_tipo": "percentual",
+      "art_523": "nao_aplicar"
+    }
+  }
+]
